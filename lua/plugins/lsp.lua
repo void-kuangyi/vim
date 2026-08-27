@@ -9,7 +9,7 @@ return {
 			local capabilities = require("blink.cmp").get_lsp_capabilities()
 
 			require("mason-lspconfig").setup({
-				automatic_installation = false,
+				automatic_installation = true,
 				handlers = {
 					function(server_name)
 						require("lspconfig")[server_name].setup({
